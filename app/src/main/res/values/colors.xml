@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_cyan">#00FFCB</color>
+    <color name="red_accent">#FF0034</color>
+    <color name="gold_star">#FFC700</color>
+    <color name="gray_light">#E8E8E8</color>
+    <color name="gray_card">#E7E4E4</color>
+    <color name="gray_medium">#D9D9D9</color>
+    <color name="gray_text">#4A4949</color>
+    <color name="background_light">#F5F5F5</color>
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#1E1E1E</color>
+    <color name="text_gray">#756767</color>
+    <color name="text_black_60">#99000000</color>
+    <color name="dark_gray">#4A4949</color>
+    <color name="button_disabled">#929292</color>
+    <color name="overlay_dark">#CC000000</color>
+</resources>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="115dp"
+    android:layout_marginBottom="15dp"
+    app:cardBackgroundColor="@color/gray_light"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="0dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="14dp">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_avatar"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            app:cardBackgroundColor="@color/black"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="4dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/iv_doctor_avatar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                tools:src="@android:drawable/ic_menu_myplaces" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/tv_doctor_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
+            android:text="@string/dr_alexa_sharma"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.04"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/card_avatar"
+            app:layout_constraintTop_toTopOf="@id/card_avatar" />
+
+        <TextView
+            android:id="@+id/tv_working_hours"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/working_hours"
+            android:textColor="@color/gray_text"
+            android:textSize="10sp"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.06"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/tv_doctor_name"
+            app:layout_constraintTop_toBottomOf="@id/tv_doctor_name" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            app:layout_constraintStart_toStartOf="@id/tv_doctor_name"
+            app:layout_constraintTop_toBottomOf="@id/tv_working_hours">
+
+            <ImageView
+                android:layout_width="17dp"
+                android:layout_height="16dp"
+                android:src="@android:drawable/btn_star_big_on"
+                android:tint="@color/gold_star" />
+
+            <ImageView
+                android:layout_width="17dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="6dp"
+                android:src="@android:drawable/btn_star_big_on"
+                android:tint="@color/gold_star" />
+
+            <ImageView
+                android:layout_width="17dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="6dp"
+                android:src="@android:drawable/btn_star_big_on"
+                android:tint="@color/gold_star" />
+
+            <ImageView
+                android:layout_width="17dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="6dp"
+                android:src="@android:drawable/btn_star_big_on"
+                android:tint="@color/gold_star" />
+
+            <ImageView
+                android:layout_width="17dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="6dp"
+                android:src="@android:drawable/btn_star_big_on"
+                android:tint="@color/gold_star" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="7dp"
+                android:text="@string/rating_value"
+                android:textColor="@color/black"
+                android:textSize="12sp"
+                android:letterSpacing="0.04" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

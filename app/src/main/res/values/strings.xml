@@ -1,0 +1,101 @@
+<resources>
+    <string name="app_name">Sky Health</string>
+    
+    <!-- Intro Screen -->
+    <string name="sky_health">SKY HEALTH</string>
+    <string name="improve_lifestyle">IMPROVE YOUR LIFESTYLE</string>
+    <string name="tagline">Striving to improve\ncommunity health\ncare and practices</string>
+    <string name="skip">Skip</string>
+    
+    <!-- User Selection Screen -->
+    <string name="user_selection">USER SELECTION</string>
+    <string name="doctor">Doctor</string>
+    <string name="patient">Patient</string>
+    
+    <!-- Login Screen -->
+    <string name="login">LOGIN</string>
+    <string name="email">EMAIL</string>
+    <string name="email_hint">RT8918351@GMAIL.COM</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="or">OR</string>
+    <string name="log_in_with">Log in with</string>
+    <string name="dont_have_account">Don\'t have an account? </string>
+    <string name="register_now">Register now</string>
+    
+    <!-- Forgot Password Screen -->
+    <string name="forgot_password_title">FORGOT PASSWORD</string>
+    <string name="forgot_password_instruction">Please Enter Your Register Mobile Number\nTo Receive a Verification Code</string>
+    <string name="mobile_number">Mobile Number</string>
+    <string name="mobile_hint">91+ 9250828765</string>
+    <string name="send">SEND</string>
+    
+    <!-- OTP Screen -->
+    <string name="verify_number">VERIFY YOUR NUMBER</string>
+    <string name="otp_instruction">Please Enter The 4 Digit Code Sent To\n 91+ 9250828765\n</string>
+    <string name="resend_code">Resend Code\n</string>
+    <string name="timer">00.20</string>
+    <string name="verify">VERIFY</string>
+    
+    <!-- Create Password Screen -->
+    <string name="create_password_title">CREATE NEW PASSWORD</string>
+    <string name="create_password_instruction">Your New Password Must Be Different\nFrom Previously Used Password\n</string>
+    <string name="password_placeholder">**********</string>
+    <string name="save">SAVE</string>
+    
+    <!-- Signup Screen -->
+    <string name="signup">SIGNUP</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="designation">Designation</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="already_have_account">Already have an account</string>
+    <string name="change_password_link">Change Password\n</string>
+    
+    <!-- Home Screen -->
+    <string name="lets_find_specialist">Lets Find Your Specialist</string>
+    <string name="search_hint">Search....</string>
+    <string name="top_doctor">Top Doctor</string>
+    <string name="see_all">See all</string>
+    <string name="heart_specialist">Heart Specialist</string>
+    <string name="dr_alexa_sharma">Dr.Alexa Sharma</string>
+    <string name="working_hours">10:00 AM to 7:00PM</string>
+    <string name="rating_value">4.9</string>
+    <string name="home">Home</string>
+    
+    <!-- Doctor Details Screen -->
+    <string name="contact_details">Contact Details</string>
+    <string name="phone_number">91+8546652338</string>
+    <string name="email_address">alexasharma@gmail.com</string>
+    <string name="address">k-74,saraswati vihar,ph-1\nrohini,delhi-110085</string>
+    <string name="book_appointment">BOOK APPOINMENT</string>
+    
+    <!-- Appointment Screen -->
+    <string name="appointment_date">Appoinment Date</string>
+    <string name="date_label">DATE</string>
+    <string name="time_label">TIME</string>
+    <string name="august">August</string>
+    <string name="done">DONE</string>
+    
+    <!-- Notifications -->
+    <string name="notification_time">5 min ago</string>
+    <string name="notification_message">Accept your appoinment on your\nselected date and time</string>
+    
+    <!-- Settings -->
+    <string name="personal_info">Personal Info</string>
+    <string name="security">Security</string>
+    <string name="general">General</string>
+    <string name="your_profile">Your profile</string>
+    <string name="history_transaction">History Transaction</string>
+    <string name="change_password">Change password</string>
+    <string name="notification">Notification</string>
+    <string name="languages">Languages</string>
+    <string name="help_and_support">Help and Support</string>
+    
+    <!-- Success Screen -->
+    <string name="booking_successful">BOOKING SUCCESSFUL</string>
+    <string name="appointment_confirmed">Your Appoinment Successfully Confirmed</string>
+    <string name="exercise_service">Exercise Service</string>
+    <string name="easy">Easy</string>
+    <string name="moderate">Moderate</string>
+</resources>
